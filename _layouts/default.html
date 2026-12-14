@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: 'FiveZero Games makes small, friendly games and apps. Free, with no ads and no tracking.' }}">
+  <link rel="icon" type="image/png" href="{{ page.icon | default: '/assets/dice-tray-icon.png' | relative_url }}">
+  <style>
+    :root { color-scheme: dark; --bg: #07090c; --panel: #11151b; --text: #ecedee; --muted: #9aa0a6; --accent: #4ddb7a; --line: #222831; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+           font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 36px 22px 64px; }
+    .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 40px; }
+    .brand { color: var(--text); text-decoration: none; font-weight: 800; font-size: 22px; letter-spacing: .02em; }
+    .brand b { color: var(--accent); font-weight: 800; }
+    .top nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
+    .top nav a:hover { color: var(--text); }
+    h1 { font-size: 34px; line-height: 1.15; margin: 0 0 10px; }
+    h2 { font-size: 21px; margin: 34px 0 8px; }
+    a { color: var(--accent); }
+    ul { padding-left: 22px; }
+    li { margin: 4px 0; }
+    em, .muted { color: var(--muted); }
+    .lede { font-size: 20px; color: var(--muted); margin: 0 0 32px; }
+    .card { display: flex; gap: 18px; align-items: center; background: var(--panel); border: 1px solid var(--line);
+            border-radius: 18px; padding: 18px; text-decoration: none; color: var(--text); margin: 14px 0; }
+    .card:hover { border-color: var(--accent); }
+    .card img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+    .card strong { font-size: 19px; display: block; }
+    .card span { color: var(--muted); font-size: 15px; }
+    .app-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .app-head img { width: 56px; height: 56px; border-radius: 13px; }
+    footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <a class="brand" href="{{ '/' | relative_url }}">FIVE<b>ZERO</b></a>
+      <nav>
+        <a href="{{ '/#games' | relative_url }}">Games</a>
+        <a href="mailto:{{ site.contact_email }}">Contact</a>
+      </nav>
+    </div>
+    {% if page.app_name %}
+    <div class="app-head">
+      <img src="{{ page.icon | relative_url }}" alt="">
+      <strong>{{ page.app_name }}</strong>
+    </div>
+    {% endif %}
+    {{ content }}
+    <footer>
+      © {{ site.time | date: '%Y' }} {{ site.company }} ·
+      {% if page.app_name %}<a href="{{ '/dice-tray/' | relative_url }}">Support</a> ·
+      <a href="{{ '/dice-tray/privacy/' | relative_url }}">Privacy policy</a> · {% endif %}
+      <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+    </footer>
+  </main>
+</body>
+</html>

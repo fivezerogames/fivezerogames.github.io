@@ -1,0 +1,8 @@
+# Website for FiveZero Games, served at https://fivezerogames.com
+title: FiveZero Games
+company: FiveZero Games
+founder: James Krill
+contact_email: hello@fivezerogames.com
+lang: en
+markdown: kramdown
+exclude: [README.md]

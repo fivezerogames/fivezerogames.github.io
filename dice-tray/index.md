@@ -1,0 +1,35 @@
+---
+layout: default
+title: Dice Tray support
+app_name: Dice Tray
+icon: /assets/dice-tray-icon.png
+permalink: /dice-tray/
+---
+
+
+# {{ page.app_name }} support
+
+{{ page.app_name }} is a simple 3D dice roller. Swipe up to roll, double tap to change how many dice you roll (one to six), and add up several rolls on the floor display.
+
+## Contact
+
+Questions, problems or ideas? Email **[{{ site.contact_email }}](mailto:{{ site.contact_email }})** and I'll get back to you.
+
+## How to use it
+
+- **Roll:** swipe up on the screen. With "Tilt & shake controls" on, you can also shake your phone.
+- **Change the number of dice:** double tap anywhere.
+- **Add up rolls:** press and hold the **+** circle on the floor until the ring fills. Each roll is then added to the total on the right. Hold the **+** again to stop.
+- **Reset the total:** press and hold the total until the ring fills.
+- **History and settings:** open the menu to see past rolls, clear your history, and turn tilt & shake controls or haptic feedback on or off.
+
+## Common questions
+
+**A die didn't roll, or it says "Try again".**
+Swipe up a little faster or longer. If a die gets stuck against a wall, the tray shakes it loose and asks you to roll again.
+
+**Shaking the phone does nothing.**
+Turn on "Tilt & shake controls" in the menu.
+
+**Does the app collect my data?**
+No. Everything stays on your device. See the [privacy policy]({{ '/dice-tray/privacy/' | relative_url }}).
