@@ -3,6 +3,7 @@ layout: default
 title: Dice Tray support
 app_name: Dice Tray
 icon: /assets/dice-tray-icon.png
+app_home: /dice-tray/
 permalink: /dice-tray/
 ---
 

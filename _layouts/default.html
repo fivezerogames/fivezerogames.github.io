@@ -54,8 +54,8 @@
     {{ content }}
     <footer>
       © {{ site.time | date: '%Y' }} {{ site.company }} ·
-      {% if page.app_name %}<a href="{{ '/dice-tray/' | relative_url }}">Support</a> ·
-      <a href="{{ '/dice-tray/privacy/' | relative_url }}">Privacy policy</a> · {% endif %}
+      {% if page.app_home %}<a href="{{ page.app_home | relative_url }}">Support</a> ·
+      <a href="{{ page.app_home | append: 'privacy/' | relative_url }}">Privacy policy</a> · {% endif %}
       <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
     </footer>
   </main>

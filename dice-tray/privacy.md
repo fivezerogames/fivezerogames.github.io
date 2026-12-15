@@ -3,6 +3,7 @@ layout: default
 title: Dice Tray privacy policy
 app_name: Dice Tray
 icon: /assets/dice-tray-icon.png
+app_home: /dice-tray/
 permalink: /dice-tray/privacy/
 ---
 
