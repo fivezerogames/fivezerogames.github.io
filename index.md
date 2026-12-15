@@ -13,6 +13,14 @@ layout: default
     <img src="{{ '/assets/dice-tray-icon.png' | relative_url }}" alt="">
     <div><strong>Dice Tray</strong><span>A tactile 3D dice roller. Swipe to roll, shake to rattle, and add up your rolls.</span></div>
   </a>
+  <a class="card" href="{{ '/collect-the-squares/' | relative_url }}">
+    <img src="{{ '/assets/collect-the-squares-icon.png' | relative_url }}" alt="">
+    <div><strong>Collect The Squares</strong><span>A fast grid speedrun. Collect every square, beat the clock, and top the leaderboard. Coming soon.</span></div>
+  </a>
+  <a class="card" href="{{ '/frogito/' | relative_url }}">
+    <img src="{{ '/assets/frogito-icon.png' | relative_url }}" alt="">
+    <div><strong>Frogito</strong><span>A pixel-art adventure from tadpole to hero. Lick flies, swing through the woods, and bring your village home. In development.</span></div>
+  </a>
 </div>
 
 ## Say hello
