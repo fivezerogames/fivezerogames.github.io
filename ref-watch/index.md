@@ -1,0 +1,42 @@
+---
+layout: default
+title: REF support
+description: "REF: Soccer Referee Watch App. Run the match clock, score, cards and stoppage time from your Apple Watch. Free, no ads, no tracking."
+app_name: "REF: Soccer Referee"
+icon: /assets/ref-watch-icon.png
+og_image: /assets/og/ref-watch.png
+app_home: /ref-watch/
+permalink: /ref-watch/
+---
+
+<img class="hero" src="{{ '/assets/og/ref-watch.png' | relative_url }}" alt="REF, the soccer referee app for Apple Watch">
+
+# REF support
+
+REF is a soccer referee app for Apple Watch and iPhone. Run the whole match from your wrist: the clock, the score, cards with player numbers, stoppage time and halftime, with haptic alarms so you never miss the end of a half. Your matches sync to your iPhone afterwards so you can look back at the log or fix a mistake.
+
+## Contact
+
+Questions, problems or ideas? Email **[{{ site.contact_email }}](mailto:{{ site.contact_email }})** and I'll get back to you.
+
+## How to use it
+
+- **Set up a match on the watch:** tap **New match**, then tap each row to cycle through it: preset (Youth, Club / Adult, High school), half length, halftime, pausing, the two teams and who kicks off. You can also set up the next match on your iPhone and it appears on the watch.
+- **Start:** tap **Start Clock** at kickoff. If you started by mistake, the back button in the first 20 seconds takes it back.
+- **Goals and cards:** tap a team's side of the screen, pick goal, yellow or red, and enter the player number. A second yellow for the same player logs a red automatically.
+- **Stoppage and pausing:** swipe left for the controls. With **Add time** the clock keeps running and the stoppage you log shows as +m:ss above the clock. With **Stop clock** the clock freezes until you resume.
+- **Count up or down:** press and hold the clock.
+- **Undo:** swipe left to **Undo** and confirm.
+- **Game log:** turn the Digital Crown during play, or open it from the controls, halftime or full time, to see and edit every event.
+- **Abandon a match:** hold **Abandon match** for five seconds at the bottom of the controls or at halftime, and pick a reason. The log is kept.
+
+## Common questions
+
+**Will the alarm go off with my wrist down?**
+Yes. REF keeps itself running during a match so the clock and the haptic alarms work with your wrist down. To do this it starts a workout session, which is why it asks for Health permission. Nothing is read from or saved to Health.
+
+**My matches aren't showing on my iPhone.**
+Matches sync at halftime and full time when your iPhone is nearby. Open the REF app on your iPhone and give it a moment.
+
+**Does the app collect my data?**
+No. Everything stays on your watch and your iPhone. See the [privacy policy]({{ '/ref-watch/privacy/' | relative_url }}).

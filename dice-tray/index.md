@@ -3,14 +3,24 @@ layout: default
 title: Dice Tray support
 app_name: Dice Tray
 icon: /assets/dice-tray-icon.png
+og_image: /assets/og/dice-tray.png
 app_home: /dice-tray/
 permalink: /dice-tray/
 ---
 
 
+<img class="hero" src="{{ '/assets/og/dice-tray.png' | relative_url }}" alt="Dice Tray: real 3D dice, swipe to roll">
+
 # {{ page.app_name }} support
 
 {{ page.app_name }} is a simple 3D dice roller. Swipe up to roll, double tap to change how many dice you roll (one to six), and add up several rolls on the floor display.
+
+<div class="gallery" markdown="0">
+  <img src="{{ '/assets/dice-tray/01-roll.png' | relative_url }}" alt="Three dice rolled for a total of 12">
+  <img src="{{ '/assets/dice-tray/02-add-up.png' | relative_url }}" alt="Adding up rolls: 28 over 5 rolls">
+  <img src="{{ '/assets/dice-tray/03-five-dice.png' | relative_url }}" alt="Five dice rolled for a total of 15">
+  <img src="{{ '/assets/dice-tray/04-history.png' | relative_url }}" alt="Roll history">
+</div>
 
 ## Contact
 
