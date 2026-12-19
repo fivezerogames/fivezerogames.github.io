@@ -2,11 +2,11 @@
 layout: default
 ---
 
-# Small games, made with care.
+# Small games and apps, made with care.
 
-<p class="lede">FiveZero Games is an independent studio making simple, friendly games and apps. Free to play, with no ads and no tracking.</p>
+<p class="lede">FiveZero Games is an independent studio making simple, friendly games and apps. Free, with no ads and no tracking.</p>
 
-## Games {#games}
+## Games and apps {#games}
 
 <div class="games" markdown="0">
   <a class="card" href="{{ '/dice-tray/' | relative_url }}">
@@ -29,4 +29,4 @@ layout: default
 
 ## Say hello
 
-Ideas, bug reports or just want to chat about games? Email **[{{ site.contact_email }}](mailto:{{ site.contact_email }})**.
+Ideas, bug reports or just want to chat about our games and apps? Email **[{{ site.contact_email }}](mailto:{{ site.contact_email }})**.
