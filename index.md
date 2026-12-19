@@ -11,7 +11,7 @@ layout: default
 <div class="games" markdown="0">
   <a class="card" href="{{ '/dice-tray/' | relative_url }}">
     <img src="{{ '/assets/dice-tray-icon.png' | relative_url }}" alt="">
-    <div><strong>Dice Tray</strong><span>A tactile 3D dice roller. Swipe to roll, shake to rattle, and add up your rolls.</span></div>
+    <div><strong>Dice Tray</strong><span>A tactile 3D dice roller. Swipe to roll, shake to rattle, and add up your rolls.</span><em>Free on the App Store</em></div>
   </a>
   <a class="card" href="{{ '/ref-watch/' | relative_url }}">
     <img src="{{ '/assets/ref-watch-icon.png' | relative_url }}" alt="">
