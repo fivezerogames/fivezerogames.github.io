@@ -17,6 +17,10 @@ layout: default
     <img src="{{ '/assets/ref-watch-icon.png' | relative_url }}" alt="">
     <div><strong>REF: Soccer Referee</strong><span>Run the match from your Apple Watch: clock, score, cards, stoppage time and halftime alarms.</span></div>
   </a>
+  <a class="card" href="{{ '/whats-the-score/' | relative_url }}">
+    <img src="{{ '/assets/whats-the-score-icon.png' | relative_url }}" alt="">
+    <div><strong>What's the Score</strong><span>A simple scoreboard for 1 to 4 players or teams, with presets for sports and board games.</span></div>
+  </a>
   <a class="card" href="{{ '/collect-the-squares/' | relative_url }}">
     <img src="{{ '/assets/collect-the-squares-icon.png' | relative_url }}" alt="">
     <div><strong>Collect The Squares</strong><span>A fast grid speedrun. Collect every square, beat the clock, and top the leaderboard. Coming soon.</span></div>
