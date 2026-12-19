@@ -13,6 +13,10 @@ layout: default
     <img src="{{ '/assets/dice-tray-icon.png' | relative_url }}" alt="">
     <div><strong>Dice Tray</strong><span>A tactile 3D dice roller. Swipe to roll, shake to rattle, and add up your rolls.</span></div>
   </a>
+  <a class="card" href="{{ '/ref-watch/' | relative_url }}">
+    <img src="{{ '/assets/ref-watch-icon.png' | relative_url }}" alt="">
+    <div><strong>REF: Soccer Referee</strong><span>Run the match from your Apple Watch: clock, score, cards, stoppage time and halftime alarms.</span></div>
+  </a>
   <a class="card" href="{{ '/collect-the-squares/' | relative_url }}">
     <img src="{{ '/assets/collect-the-squares-icon.png' | relative_url }}" alt="">
     <div><strong>Collect The Squares</strong><span>A fast grid speedrun. Collect every square, beat the clock, and top the leaderboard. Coming soon.</span></div>
