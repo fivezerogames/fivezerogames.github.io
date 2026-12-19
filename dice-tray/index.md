@@ -6,6 +6,8 @@ icon: /assets/dice-tray-icon.png
 og_image: /assets/og/dice-tray.png
 app_home: /dice-tray/
 permalink: /dice-tray/
+app_store_id: 6847899665
+app_store_url: https://apps.apple.com/us/app/dice-tray-roll-add/id6847899665
 ---
 
 
@@ -13,7 +15,9 @@ permalink: /dice-tray/
 
 # {{ page.app_name }} support
 
-{{ page.app_name }} is a simple 3D dice roller. Swipe up to roll, double tap to change how many dice you roll (one to six), and add up several rolls on the floor display.
+{{ page.app_name }} is a simple 3D dice roller. Swipe up to roll, double tap to change how many dice you roll (one to six), and add up several rolls on the floor display. It's free, with no ads and no tracking.
+
+{% include app-store-badge.html %}
 
 <div class="gallery" markdown="0">
   <img src="{{ '/assets/dice-tray/01-roll.png' | relative_url }}" alt="Three dice rolled for a total of 12">
