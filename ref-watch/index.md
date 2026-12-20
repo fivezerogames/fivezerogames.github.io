@@ -7,13 +7,17 @@ icon: /assets/ref-watch-icon.png
 og_image: /assets/og/ref-watch.png
 app_home: /ref-watch/
 permalink: /ref-watch/
+app_store_id: 6848860180
+app_store_url: https://apps.apple.com/us/app/ref-soccer-referee-watch-app/id6848860180
 ---
 
 <img class="hero" src="{{ '/assets/og/ref-watch.png' | relative_url }}" alt="REF, the soccer referee app for Apple Watch">
 
 # REF support
 
-REF is a soccer referee app for Apple Watch and iPhone. Run the whole match from your wrist: the clock, the score, cards with player numbers, stoppage time and halftime, with haptic alarms so you never miss the end of a half. Your matches sync to your iPhone afterwards so you can look back at the log or fix a mistake.
+REF is a soccer referee app for Apple Watch and iPhone. Run the whole match from your wrist: the clock, the score, cards with player numbers, stoppage time and halftime, with haptic alarms so you never miss the end of a half. Your matches sync to your iPhone afterwards so you can look back at the log or fix a mistake. It's free, with no ads and no tracking.
+
+{% include app-store-badge.html %}
 
 ## Contact
 
