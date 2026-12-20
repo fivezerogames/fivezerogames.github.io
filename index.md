@@ -15,7 +15,7 @@ layout: default
   </a>
   <a class="card" href="{{ '/ref-watch/' | relative_url }}">
     <img src="{{ '/assets/ref-watch-icon.png' | relative_url }}" alt="">
-    <div><strong>REF: Soccer Referee</strong><span>Run the match from your Apple Watch: clock, score, cards, stoppage time and halftime alarms.</span></div>
+    <div><strong>REF: Soccer Referee</strong><span>Run the match from your Apple Watch: clock, score, cards, stoppage time and halftime alarms.</span><em>Free on the App Store</em></div>
   </a>
   <a class="card" href="{{ '/whats-the-score/' | relative_url }}">
     <img src="{{ '/assets/whats-the-score-icon.png' | relative_url }}" alt="">
