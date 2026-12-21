@@ -25,4 +25,4 @@ A preset sets how the clock behaves. You can still change the half length, halft
 
 - REF remembers the preset you used last, so set it once for the kind of game you do most.
 - Doing a few age groups in one day? Queue each match from your iPhone with its own preset and half length.
-- A cup game that's level at full time? The full-time screen offers **Extra time** and **Penalties**. You'll only see them when the score is level.
+- Tournament or playoff game? Set **If tied** on the setup screen: **Penalties** goes straight to a shootout (common in youth tournaments), and **ET + penalties** plays extra time first. Leave it **Off** for league games, and a draw stands.

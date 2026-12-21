@@ -41,7 +41,7 @@ Questions, problems or ideas? Email **[{{ site.contact_email }}](mailto:{{ site.
 - **Undo:** swipe left to **Undo** and confirm.
 - **Game log:** turn the Digital Crown during play, or open it from the controls, halftime or full time, to see and edit every event.
 - **Abandon a match:** hold **Abandon match** for five seconds at the bottom of the controls or at halftime, and pick a reason. The log is kept.
-- **Extra time and penalties:** if the score is level at full time, the full-time screen offers **Extra time** and **Penalties**. For penalties, tap **Goal** or **Miss** for each kick and REF keeps track of whose turn it is and when it's decided.
+- **Extra time and penalties:** for tournaments and playoffs, set **If tied** when you set up the match: **Penalties**, or **ET + penalties**. If the score is level at full time, the full-time screen offers the next step. For penalties, tap **Goal** or **Miss** for each kick and REF keeps track of whose turn it is and when it's decided.
 - **Share a summary:** on your iPhone, open a match and tap **Share match summary** to send the score, goals and cards by minute.
 - **Save to Health:** turn it on at the bottom of the watch's home screen and each match is saved as a soccer workout with your heart rate. It's off unless you turn it on.
 - **Help and practice:** at the bottom of the watch's home screen. Feel the alarm again or run a practice match.
