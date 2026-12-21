@@ -17,6 +17,10 @@ layout: default
     <img src="{{ '/assets/ref-watch-icon.png' | relative_url }}" alt="">
     <div><strong>REF: Soccer Referee</strong><span>Run the match from your Apple Watch: clock, score, cards, stoppage time and halftime alarms.</span><em>Free on the App Store</em></div>
   </a>
+  <a class="card" href="{{ '/pitchside/' | relative_url }}">
+    <img src="{{ '/assets/pitchside-icon.png' | relative_url }}" alt="">
+    <div><strong>Pitchside</strong><span>A game-day board for soccer coaches: subs, fair playing time and stats, on iPhone, iPad and Apple Watch. Coming soon.</span></div>
+  </a>
   <a class="card" href="{{ '/whats-the-score/' | relative_url }}">
     <img src="{{ '/assets/whats-the-score-icon.png' | relative_url }}" alt="">
     <div><strong>What's the Score</strong><span>A simple scoreboard for 1 to 4 players or teams, with presets for sports and board games.</span></div>
