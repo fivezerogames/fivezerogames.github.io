@@ -1,0 +1,18 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_style.css"><style>
+/* 1280x720 rendered at 3x. The pixel font is read from a collect-the-squares clone beside this repo. Keep the bottom right corner clear: YouTube puts the duration there. */
+@font-face { font-family: PIX; src: url(../../../collect-the-squares/assets/fonts/PeaberryBase.ttf); }
+html, body { width: 1280px; height: 720px; background: #000; }
+.t { position: absolute; left: 64px; top: 70px; font: 176px/.86 PIX; color: #7bff95; white-space: pre; }
+.k { position: absolute; left: 150px; bottom: 58px; font: 900 44px/1 IDB; }
+.k img { position: absolute; left: -90px; top: -14px; width: 72px; }
+</style></head><body>
+<div class="t">COLLECT
+<span style="color:#fff">THE</span>
+SQUARES</div>
+<div class="k"><img src="../fivezero-mark.svg">Gameplay trailer</div>
+<script>
+const add = (cls, x, y, s) => { const d = document.createElement('div'); d.className = 'a ' + cls;
+  d.style.cssText = `left:${x}px;top:${y}px;width:${s}px;height:${s}px;` + (cls ? `border-width:${Math.round(s * .09)}px` : 'background:#fff'); document.body.append(d); };
+add('sq on', 1010, 290, 150); [30, 22, 16, 10].forEach((s, i) => add('', 896 - i * 46, 290, s));
+add('sq g', 1180, 290, 110); add('sq', 1180, 120, 110); add('sq', 1010, 120, 110);
+</script></body></html>

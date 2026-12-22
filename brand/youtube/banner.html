@@ -1,0 +1,33 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_style.css"><style>
+/* 2560x1440. TV shows all of it, desktop the middle 2560x423, phones the middle 1546x423. */
+html, body { width: 2560px; height: 1440px; }
+.word { position: absolute; left: 0; right: 0; top: 596px; text-align: center; font: 900 184px/1 IDB; letter-spacing: -.02em; }
+.sub { position: absolute; left: 0; right: 0; top: 794px; text-align: center; font: 600 41px/1 IDS; color: #b8bdc3; }
+</style></head><body>
+<div class="a ring" style="left:1280px;top:720px;width:1250px;height:1250px;border-width:80px"></div>
+<div class="word">FIVE<span class="green">ZERO</span></div>
+<div class="sub">Small games and apps, made with care.</div>
+<script>
+const add = (cls, x, y, w, h, r = 0, css = '', html = '') => {
+  const d = document.createElement('div'); d.className = 'a ' + cls;
+  d.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px;--r:${r}deg;${css}`; d.innerHTML = html; document.body.append(d); };
+const die = (n, x, y, w, r) => { const i = new Image(); i.src = `art/die-${n}.png`; i.className = 'a';
+  i.style.cssText = `left:${x}px;top:${y}px;width:${w}px;--r:${r}deg`; document.body.append(i); };
+const sq = (x, y, s, c = '') => add('sq ' + c, x, y, s, s, 0, `border-width:${Math.round(s * .09)}px`);
+// Dice Tray: one die lands on the ring, inside the phone crop
+die(1, 650, 726, 262, 0); die(2, 300, 1190, 330, 10); die(3, 790, 1300, 236, 0); die(4, 1850, 170, 270, 0);
+// Collect the Squares: the player dashing along its row
+for (let i = 0; i < 4; i++) add('', 218 - i * 52, 720, 32 - i * 7, 32 - i * 7, 0, 'background:#fff');
+sq(318, 720, 124, 'on'); sq(446, 590, 80, 'g'); sq(150, 850, 80); sq(446, 850, 80); sq(150, 590, 80);
+sq(300, 250, 150, 'g'); sq(560, 130, 100); sq(120, 420, 100);
+// REF: cards held over the ring
+add('card y', 1856, 706, 156, 216, -14); add('card rd', 1944, 734, 156, 216, 11);
+// What's the Score
+add('score', 2190, 716, 204, 204, -5, 'font-size:100px', '5:0');
+// Pitchside
+const tile = (n, pos, x, y, w, r) => add('tile', x, y, w, w * 1.08, r, '',
+  `<div style="font:900 ${w * .5}px/1 IDB;margin-top:${w * .14}px">${n}</div><div style="font:600 ${w * .17}px/1 IDS;color:#9aa0a6;margin-top:${w * .06}px">${pos}</div>`);
+tile(5, 'CM', 2424, 724, 180, 6); tile(10, 'ST', 2290, 1170, 270, -8);
+add('card y', 2330, 290, 200, 276, 14); sq(2070, 410, 90, 'g'); sq(1900, 1310, 100);
+</script>
+</body></html>
