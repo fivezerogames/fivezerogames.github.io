@@ -10,7 +10,7 @@ permalink: /collect-the-squares/privacy/
 
 # Privacy policy for {{ page.app_name }}
 
-**Effective date:** December 14, 2026
+**Effective date:** December 21, 2026
 
 {{ page.app_name }} ("the game") is made by {{ site.company }}, an independent studio run by {{ site.founder }} ("I", "me"). This policy explains what information the game uses, why, and what you can do about it.
 
@@ -26,7 +26,7 @@ permalink: /collect-the-squares/privacy/
 
 The game saves these on your own device:
 
-- **Settings:** music and sound volume, and any controls you've changed.
+- **Settings:** music and sound volume, vibration on or off, and any controls you've changed.
 - **Guest progress:** the furthest level you've reached and your best time on each level, if you play as a guest.
 - **Sign-in session:** if you have an account, a sign-in token so you stay signed in. It is removed when you sign out.
 
@@ -63,7 +63,7 @@ Your account information is kept for as long as you have an account. When you de
 
 - **Play without an account.** Everything works as a guest except the online leaderboards and saving online.
 - **Change your initials or password** on the game's Account screen.
-- **Delete your account** by emailing [{{ site.contact_email }}](mailto:{{ site.contact_email }}) from the address you signed up with. It's deleted within 30 days. See [how to delete your account]({{ '/collect-the-squares/#delete-your-account' | relative_url }}).
+- **Delete your account** in the game (Account, then Delete account), which takes effect immediately, or by emailing [{{ site.contact_email }}](mailto:{{ site.contact_email }}) from the address you signed up with, which is done within 30 days. See [how to delete your account]({{ '/collect-the-squares/#delete-your-account' | relative_url }}).
 - **Ask what's stored about you**, or ask for a correction, at the same address.
 
 ## Children

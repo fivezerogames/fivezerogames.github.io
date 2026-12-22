@@ -21,11 +21,12 @@ Questions, problems or ideas? Email **[{{ site.contact_email }}](mailto:{{ site.
 
 ## How to play
 
-- **Move** one cell at a time. Hold a direction to keep going, and hold **sprint** to go faster.
+- **Move** one cell at a time. Hold a direction to keep going, and hold **sprint** to go faster. On a phone or tablet, drag anywhere on the left side of the controls to steer, hold **DASH** to go faster and tap **USE** for a powerup.
 - **Collect every outlined square** to clear the level. The clock starts on your first move.
 - **Powerups** sit in the corners from level 2: **Burst** (move faster for three seconds), **Magnet** (pull every square two cells toward you) and **Warp** (jump to the nearest square). They're used in the order you pick them up.
 - **Race the Clock** (main menu): pick a level and race your own best time or the world record. If the countdown reaches zero first, your square explodes.
 - **Levels** (main menu): replay any level you've reached and see the best time on each.
+- **On phones** the board is taller and narrower, so it fits above the controls. Phone times go on their own leaderboards, separate from tablet and computer times, so every race is fair. Your progress is shared everywhere you sign in.
 
 ## Accounts
 
@@ -37,7 +38,11 @@ With an account (an email address and a password), your progress is saved online
 
 ## Delete your account
 
-To delete your account and everything stored with it (your email address, initials, times and progress), email **[{{ site.contact_email }}](mailto:{{ site.contact_email }})** from the address you signed up with, with the subject "Delete my account". Your account is deleted within 30 days, and you'll get a reply when it's done. Your times are removed from the leaderboards at the same time.
+You can delete your account and everything stored with it (your email address, initials, times and progress) at any time. Your times are removed from the leaderboards at the same moment.
+
+**In the game:** sign in, open **Account**, choose **Delete account**, then **Yes, delete forever**. It happens right away and can't be undone.
+
+**Without the game:** email **[{{ site.contact_email }}](mailto:{{ site.contact_email }})** from the address you signed up with, with the subject "Delete my account". Your account is deleted within 30 days, and you'll get a reply when it's done.
 
 ## Common questions
 
