@@ -27,3 +27,5 @@ Remake everything with `python3 brand/make_brand.py` (needs `pip install fonttoo
 Where the splash is used:
 - Dice Tray: `assets/branding/fivezero-splash.png` (Godot boot splash, also the iOS launch screen)
 - REF: `RefPhone/Assets.xcassets/LaunchLogo.imageset` (iPhone launch screen)
+
+`youtube/` holds the YouTube channel art; see its README.

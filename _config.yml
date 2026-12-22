@@ -6,4 +6,4 @@ founder: James Krill
 contact_email: hello@fivezerogames.com
 lang: en
 markdown: kramdown
-exclude: [README.md, brand/headers, brand/make_brand.py, brand/make_headers.sh, brand/render.js]
+exclude: [README.md, brand/headers, brand/make_brand.py, brand/make_headers.sh, brand/render.js, brand/youtube]

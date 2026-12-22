@@ -1,0 +1,19 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_style.css"><style>
+/* 1920x1080 card for the last 5 to 20 seconds. Studio's subscribe circle goes inside the ring;
+   its video element goes on the panel. ?solo drops the panel, for a channel with one video. */
+html, body { width: 1920px; height: 1080px; }
+.h { position: absolute; font: 900 76px/1 IDB; letter-spacing: -.01em; text-align: center; width: 800px; }
+.panel { position: absolute; left: 860px; top: 292px; width: 900px; height: 506px; background: #16191e; border-radius: 12px; }
+.foot { position: absolute; left: 0; right: 0; bottom: 78px; text-align: center; font: 600 38px IDS; color: #b8bdc3; }
+</style></head><body>
+<div id="ring" class="a ring" style="top:545px;width:500px;height:500px;border-width:34px"></div>
+<div id="s" class="h" style="top:150px">Subscribe</div>
+<div class="v h" style="left:910px;top:150px">Watch next</div>
+<div class="v panel"></div>
+<div class="foot">Free games and apps at <span class="green">fivezerogames.com</span></div>
+<script>
+const solo = location.search === '?solo', x = solo ? 960 : 450;
+document.getElementById('ring').style.left = x + 'px';
+document.getElementById('s').style.left = x - 400 + 'px';
+if (solo) document.querySelectorAll('.v').forEach(e => e.remove());
+</script></body></html>
