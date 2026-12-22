@@ -19,7 +19,7 @@ layout: default
   </a>
   <a class="card" href="{{ '/pitchside/' | relative_url }}">
     <img src="{{ '/assets/pitchside-icon.png' | relative_url }}" alt="">
-    <div><strong>Pitchside</strong><span>A game-day board for soccer coaches: subs, fair playing time and stats, on iPhone, iPad and Apple Watch. Coming soon.</span></div>
+    <div><strong>Pitchside</strong><span>A game-day board for soccer coaches: subs, fair playing time and stats, on iPhone, iPad and Apple Watch.</span><em>Free on the App Store</em></div>
   </a>
   <a class="card" href="{{ '/whats-the-score/' | relative_url }}">
     <img src="{{ '/assets/whats-the-score-icon.png' | relative_url }}" alt="">

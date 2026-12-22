@@ -7,6 +7,8 @@ icon: /assets/pitchside-icon.png
 og_image: /assets/og/pitchside.png
 app_home: /pitchside/
 permalink: /pitchside/
+app_store_id: 6850014148
+app_store_url: https://apps.apple.com/us/app/pitchside-soccer-gameboard/id6850014148
 ---
 
 <img class="hero" src="{{ '/assets/og/pitchside.png' | relative_url }}" alt="Pitchside, subs, playing time and stats for youth soccer coaches">
@@ -15,7 +17,7 @@ permalink: /pitchside/
 
 Pitchside is a game-day board for soccer coaches on iPhone, iPad and Apple Watch. Set up a game in a minute, run it live from the sideline, and keep playing time fair: every player's minutes count up as they play, the bench is sorted so the next player in is at the top, and a sub is one drag. After the game you get a recap with goals, assists and minutes, and season stats for the whole squad. It's free, with no ads, no accounts and no tracking.
 
-App Store link coming soon.
+{% include app-store-badge.html %}
 
 ## Contact
 
