@@ -20,7 +20,7 @@ itch_url: https://fivezerogames.itch.io/collect-the-squares
 
 {% if page.itch_url %}{% include itch-button.html %}{% endif %}
 
-<p class="muted">Coming soon to the App Store and Google Play.</p>
+<p class="muted">Coming soon to the App Store, Google Play and Steam.</p>
 
 ## Contact
 

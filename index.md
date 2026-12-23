@@ -27,7 +27,7 @@ layout: default
   </a>
   <a class="card" href="{{ '/collect-the-squares/' | relative_url }}">
     <img src="{{ '/assets/collect-the-squares-icon.png' | relative_url }}" alt="">
-    <div><strong>Collect The Squares</strong><span>A fast grid speedrun. Collect every square, beat the clock, and top the leaderboard. Coming soon.</span></div>
+    <div><strong>Collect The Squares</strong><span>A fast grid speedrun. Collect every square, beat the clock, and top the leaderboard. Coming soon to the app stores and Steam.</span><em>Free on itch.io</em></div>
   </a>
   <a class="card" href="{{ '/frogito/' | relative_url }}">
     <img src="{{ '/assets/frogito-icon.png' | relative_url }}" alt="">
