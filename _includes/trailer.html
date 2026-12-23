@@ -9,7 +9,7 @@
     event.preventDefault();
     var player = document.createElement('iframe');
     player.className = 'trailer';
-    player.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.youtubeId + '?autoplay=1&rel=0';
+    player.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.youtubeId + '?' + new URLSearchParams({ autoplay: 1, rel: 0 });
     player.title = this.getAttribute('aria-label').replace('Play the ', '');
     player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     player.allowFullscreen = true;

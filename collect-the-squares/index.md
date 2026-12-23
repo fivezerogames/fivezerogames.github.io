@@ -6,9 +6,9 @@ app_name: Collect The Squares
 icon: /assets/collect-the-squares-icon.png
 app_home: /collect-the-squares/
 permalink: /collect-the-squares/
-youtube_id:
+youtube_id: "1sIQpCSOpcA"
 trailer_poster: /assets/collect-the-squares-trailer.png
-itch_url:
+itch_url: https://fivezerogames.itch.io/collect-the-squares
 ---
 
 
