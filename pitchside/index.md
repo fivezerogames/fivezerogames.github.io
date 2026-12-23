@@ -54,3 +54,7 @@ A Live Activity with the score, the clock and when the next subs are due. It end
 
 **Does the app collect my data?**
 No. Everything stays on your devices. See the [privacy policy]({{ '/pitchside/privacy/' | relative_url }}).
+
+<p class="peerpush-badge">
+  <a href="https://peerpush.com/p/pitchside-soccer-gameboard" target="_blank" rel="noopener"><img src="https://peerpush.com/p/pitchside-soccer-gameboard/badge.png" alt="Pitchside: Soccer Gameboard on PeerPush" width="230" height="65" loading="lazy"></a>
+</p>
