@@ -1,0 +1,20 @@
+{% comment %} The player loads from YouTube only after a click, so visiting the page contacts no third party. Without JavaScript the link opens YouTube. {% endcomment %}
+<a class="trailer" href="https://www.youtube.com/watch?v={{ page.youtube_id }}" data-youtube-id="{{ page.youtube_id }}" aria-label="Play the {{ page.app_name }} trailer">
+  <img src="{{ page.trailer_poster | relative_url }}" alt="{{ page.app_name }} gameplay trailer" width="1440" height="810">
+  <span class="trailer-play" aria-hidden="true"></span>
+</a>
+<script>
+  document.querySelector('.trailer').addEventListener('click', function (event) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    var player = document.createElement('iframe');
+    player.className = 'trailer';
+    player.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.youtubeId + '?' + new URLSearchParams({ autoplay: 1, rel: 0 });
+    player.title = this.getAttribute('aria-label').replace('Play the ', '');
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    this.replaceWith(player);
+    player.focus();
+  });
+</script>

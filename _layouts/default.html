@@ -51,6 +51,15 @@
     .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0 8px; }
     .gallery img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
     @media (max-width: 560px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+    .trailer { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; border: 1px solid var(--line);
+               overflow: hidden; margin: 22px 0; background: #000; }
+    a.trailer:hover, a.trailer:focus-visible { border-color: var(--accent); }
+    .trailer img { display: block; width: 100%; height: 100%; }
+    .trailer-play { position: absolute; right: 6%; bottom: 9%; width: 17%; aspect-ratio: 3 / 2; border-radius: 14px; background: var(--accent); }
+    .trailer-play::after { content: ""; position: absolute; inset: 27% 36% 27% 40%; background: var(--bg); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+    .button { display: inline-block; background: var(--accent); color: var(--bg); font-weight: 700; text-decoration: none;
+              border-radius: 12px; padding: 12px 22px; }
+    .button:hover { filter: brightness(1.1); }
     .store-badge { margin: 18px 0 8px; }
     .store-badge img { display: block; height: 52px; width: auto; }
     .peerpush-badge { margin: 48px 0 0; }

@@ -6,6 +6,9 @@ app_name: Collect The Squares
 icon: /assets/collect-the-squares-icon.png
 app_home: /collect-the-squares/
 permalink: /collect-the-squares/
+youtube_id: "1sIQpCSOpcA"
+trailer_poster: /assets/collect-the-squares-trailer.png
+itch_url: https://fivezerogames.itch.io/collect-the-squares
 ---
 
 
@@ -13,7 +16,11 @@ permalink: /collect-the-squares/
 
 {{ page.app_name }} is a fast, simple speedrun game. Move your square onto every square on the board to fill it in, and clear the board as quickly as you can. Every level adds another square, and every run is timed.
 
-<p class="muted">Coming soon to the App Store and Google Play.</p>
+{% if page.youtube_id %}{% include trailer.html %}{% endif %}
+
+{% if page.itch_url %}{% include itch-button.html %}{% endif %}
+
+<p class="muted">Coming soon to the App Store, Google Play and Steam.</p>
 
 ## Contact
 
