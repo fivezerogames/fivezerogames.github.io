@@ -10,7 +10,7 @@ permalink: /ref-watch/privacy/
 
 # Privacy policy for REF: Soccer Referee Watch App
 
-**Effective date:** December 18, 2026
+**Effective date:** December 21, 2026
 
 REF: Soccer Referee Watch App ("the app") is made by {{ site.company }}, an independent studio run by {{ site.founder }} ("I", "me"). This policy explains what the app does and does not do with your information.
 
@@ -26,7 +26,9 @@ Matches are sent between your own Apple Watch and iPhone using Apple's Watch Con
 
 ## Health (workout session)
 
-During a match, the watch app starts a workout session so that watchOS keeps the app running with your wrist down. That is what lets the clock and the haptic alarms work reliably. Starting a workout session needs your permission to share workouts with Health. The app does not read any Health data, and it does not save any workouts, heart rate or other data to Health.
+During a match, the watch app starts a workout session so that watchOS keeps the app running with your wrist down. That is what lets the clock and the haptic alarms work reliably. Starting a workout session needs your permission to share workouts with Health.
+
+By default the app does not save anything to Health. If you turn on **Save to Health** on the watch, each match is saved to the Health app on your own devices as a soccer workout, with the heart rate, active energy and distance your watch measured during it. To do that the app asks for permission to save those types and to read your heart rate. This data goes only to Apple Health on your devices. It is never sent to me or anyone else, and you can turn the setting off or change permissions in the Health app at any time.
 
 ## Notifications and haptics
 
