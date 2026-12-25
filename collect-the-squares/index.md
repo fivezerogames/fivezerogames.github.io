@@ -9,6 +9,8 @@ permalink: /collect-the-squares/
 youtube_id: "1sIQpCSOpcA"
 trailer_poster: /assets/collect-the-squares-trailer.png
 itch_url: https://fivezerogames.itch.io/collect-the-squares
+app_store_id: 6850383598
+app_store_url: https://apps.apple.com/us/app/collect-the-squares/id6850383598
 ---
 
 
@@ -18,9 +20,11 @@ itch_url: https://fivezerogames.itch.io/collect-the-squares
 
 {% if page.youtube_id %}{% include trailer.html %}{% endif %}
 
+{% include app-store-badge.html %}
+
 {% if page.itch_url %}{% include itch-button.html %}{% endif %}
 
-<p class="muted">Coming soon to the App Store, Google Play and Steam.</p>
+<p class="muted">On iPhone and iPad now. Coming soon to the Mac App Store, Google Play and Steam.</p>
 
 ## Contact
 
