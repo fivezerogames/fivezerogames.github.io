@@ -56,3 +56,20 @@ Matches sync at halftime and full time when your iPhone is nearby. Open the REF 
 
 **Does the app collect my data?**
 No. Everything stays on your watch and your iPhone. See the [privacy policy]({{ '/ref-watch/privacy/' | relative_url }}).
+
+## What's new
+
+### Version 1.1 · December 2026
+
+Still simple, now ready for tournament days.
+
+- **Queue up to six matches** from your iPhone. Your watch shows the next one first.
+- **Extra time and penalties** for tied games, when you want them. REF keeps track of whose kick it is and when it's decided.
+- **Cards for coaches** and team officials.
+- **Share a match summary** from your iPhone, ready to send to your league.
+- **Save to Health** (optional): save each match as a soccer workout with your heart rate.
+- **A quick welcome** the first time you open REF, with a practice match to try.
+
+### Version 1.0 · December 2026
+
+- The first release: run the clock, score, cards and stoppage time from your Apple Watch.
