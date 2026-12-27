@@ -48,3 +48,13 @@ Turn on "Tilt & shake controls" in the menu.
 
 **Does the app collect my data?**
 No. Everything stays on your device. See the [privacy policy]({{ '/dice-tray/privacy/' | relative_url }}).
+
+## What's new
+
+### Version 1.0.1 · December 2026
+
+- A new FiveZero Games launch screen.
+
+### Version 1.0 · December 2026
+
+- The first release: swipe to roll one to six dice, and add up your rolls as you go.
