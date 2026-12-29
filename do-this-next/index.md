@@ -7,15 +7,17 @@ icon: /assets/do-this-next-icon.png
 og_image: /assets/og/do-this-next.png
 app_home: /do-this-next/
 permalink: /do-this-next/
+app_store_id: 6852540441
+app_store_url: https://apps.apple.com/us/app/do-this-next-simple-task-list/id6852540441
 ---
 
 <img class="hero" src="{{ '/assets/og/do-this-next.png' | relative_url }}" alt="Do This Next, a simple task list that reminds you until it's done">
 
 # Do This Next support
 
-<p class="muted">Coming soon to the App Store for iPhone and Apple Watch.</p>
-
 Do This Next keeps one simple list of the things you need to get done, with one of them at the top: do this next. Check it off, it goes away, and the next one takes its place. Until then it reminds you, as much or as little as you like. A task is just a title. It's free, with no ads, no account and no tracking.
+
+{% include app-store-badge.html %}
 
 ## Contact
 
