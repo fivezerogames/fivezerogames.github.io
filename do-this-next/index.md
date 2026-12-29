@@ -15,7 +15,7 @@ app_store_url: https://apps.apple.com/us/app/do-this-next-simple-task-list/id685
 
 # Do This Next support
 
-Do This Next keeps one simple list of the things you need to get done, with one of them at the top: do this next. Check it off, it goes away, and the next one takes its place. Until then it reminds you, as much or as little as you like. A task is just a title. It's free, with no ads, no account and no tracking.
+Do This Next shows you just today's tasks, with one of them at the top: do this next. Check it off, it goes away, and the next one takes its place. Until then it reminds you, as much or as little as you like. A task is just a title. It's free, with no ads, no account and no tracking.
 
 {% include app-store-badge.html %}
 
@@ -25,10 +25,13 @@ Questions, problems or ideas? Email **[{{ site.contact_email }}](mailto:{{ site.
 
 ## How to use it
 
-- **Add a task:** type it in the box at the bottom and pick **Today**, **This week**, **This month**, **Whenever**, or a day on the calendar. The app puts your list in order for you.
+- **Add a task:** type it in the box at the bottom and pick **Today**, **This week**, **This month**, **Whenever**, or a day on the calendar. The list shows what's for today, and the rest waits behind one tap.
 - **Say it instead:** tap the microphone next to the box and say one task or several. You can add a time, like "tomorrow" or "Monday at 3." You see what it heard before anything is added.
 - **Finish a task:** tap the check on the green card, or the circle beside any other task. Finished one by mistake? Tap **Undo** right after.
 - **Do another one first:** swipe right on a task and tap **Do next**. It stays on the green card until it's done.
+- **Put today in order:** hold a task under the green card, then drag it up or down.
+- **See tasks for later:** tap the line under today's tasks, like "5 more for later." Tap **Add to today** next to one to do it today. If you don't get to it, it goes back overnight. To always see everything, change **What the list shows** in Settings.
+- **Evening review:** if something is still open at 8 PM, one notification asks about it. Say you already did it, or move it to another time. If you skip it, nothing moves. You can also open it from the list, and change the time or turn it off in Settings.
 - **Change or delete a task:** tap it to change it. Swipe left to delete it.
 - **Tasks that come back:** tap a task and choose how often under **Comes back**. When you finish it, it goes away until it's time again.
 - **Choose your reminders:** in Settings, under **What are you like?**, pick anything from no reminders to one every 90 minutes until today's tasks are done. You can also set the hours they're allowed.
@@ -60,7 +63,7 @@ If Siri does something else, open the app's Settings and tap **Add tasks with Si
 In the app's Settings, check that you haven't picked **I've got this**, and look at your reminder hours. Notifications also need to be on for Do This Next in your iPhone's own Settings. Reminders stop once today's tasks are done.
 
 **When is "This week" up?**
-On Sunday. "This month" is up on the last day of the month. On that day the task moves to Today by itself.
+On Sunday. "This month" is up on the last day of the month. These tasks only come to today when you add them. If you don't get to one, it carries on into the next week or month.
 
 **What are the tasks under the add box?**
 The ones you've added more than once, most used first. Tap one to add it again. Hold one to stop seeing it, or turn them all off in Settings.
@@ -73,3 +76,20 @@ No. Your list is kept on your iPhone, and on your watch if you use the app there
 
 **Does the app collect my data?**
 No. I never see your list. See the [privacy policy]({{ '/do-this-next/privacy/' | relative_url }}).
+
+## What's new
+
+### Version 1.1 · December 2026
+
+Do This Next is now all about today.
+
+- **Just today:** the list opens on what's for today. Everything else waits behind one tap.
+- **Your order:** hold a task and drag it where you want it.
+- **Add to today:** tasks for this week, this month or whenever stay out of the way until you add them.
+- **Evening review:** if something is still open at 8 PM, one notification helps you sort it out.
+- **Get ahead:** when today is done, the app can suggest something small to do early.
+- **Widgets and Apple Watch** show today too.
+
+### Version 1.0 · December 2026
+
+- The first release: one simple list, one thing at the top, and friendly reminders until it's done.
