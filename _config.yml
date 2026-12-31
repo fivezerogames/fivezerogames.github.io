@@ -5,6 +5,11 @@ company: FiveZero Games
 founder: James Krill
 contact_email: hello@fivezerogames.com
 lang: en
+# Footer icons (_includes/social-links.html). Leave one blank to hide its icon.
+social:
+  instagram: https://www.instagram.com/fivezero_games/
+  youtube: https://www.youtube.com/@FiveZeroGames
+  linkedin:
 markdown: kramdown
 exclude: [README.md, brand/headers, brand/make_brand.py, brand/make_headers.sh, brand/render.js, brand/youtube, brand/linkedin]
 plugins: [jekyll-sitemap]
