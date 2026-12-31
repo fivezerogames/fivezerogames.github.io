@@ -70,6 +70,10 @@
     th, td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
     footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
     footer a { color: var(--muted); }
+    .social { display: flex; gap: 4px; margin: 8px 0 0 -10px; }
+    .social a { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; }
+    .social a:hover, .social a:focus-visible { color: var(--accent); }
+    .social svg { width: 24px; height: 24px; fill: currentColor; }
   </style>
 </head>
 <body>
@@ -93,6 +97,7 @@
       {% if page.app_home %}<a href="{{ page.app_home | relative_url }}">Support</a> ·
       <a href="{{ page.app_home | append: 'privacy/' | relative_url }}">Privacy policy</a> · {% endif %}
       <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+      {% include social-links.html %}
     </footer>
   </main>
 </body>
