@@ -93,7 +93,7 @@
     {% endif %}
     {{ content }}
     <footer>
-      © {{ site.time | date: '%Y' }} {{ site.company }} ·
+      © {{ site.time | date: '%Y' }} {{ site.legal_name }} ·
       {% if page.app_home %}<a href="{{ page.app_home | relative_url }}">Support</a> ·
       <a href="{{ page.app_home | append: 'privacy/' | relative_url }}">Privacy policy</a> · {% endif %}
       <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
