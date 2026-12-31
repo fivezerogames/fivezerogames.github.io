@@ -1,0 +1,26 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../youtube/_style.css"><style>
+/* 2100x350, rendered at 2x (4200x700). The page logo covers the lower left, so nothing important sits there. */
+html, body { width: 2100px; height: 350px; }
+.word { position: absolute; left: 0; right: 0; top: 98px; text-align: center; font: 900 112px/1 IDB; letter-spacing: -.02em; }
+.sub { position: absolute; left: 0; right: 0; top: 222px; text-align: center; font: 600 32px/1 IDS; color: #b8bdc3; }
+.card { border-radius: 12%/9%; }
+</style></head><body>
+<div class="word">FIVE<span class="green">ZERO</span></div>
+<div class="sub">Small games and apps, made with care.</div>
+<script>
+const add = (cls, x, y, w, h, r = 0, css = '', html = '') => {
+  const d = document.createElement('div'); d.className = 'a ' + cls;
+  d.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px;--r:${r}deg;${css}`; d.innerHTML = html; document.body.append(d); };
+const die = (n, x, y, w, r) => { const i = new Image(); i.src = `../youtube/art/die-${n}.png`; i.className = 'a';
+  i.style.cssText = `left:${x}px;top:${y}px;width:${w}px;--r:${r}deg`; document.body.append(i); };
+const sq = (x, y, s, c = '') => add('sq ' + c, x, y, s, s, 0, `border-width:${Math.round(s * .09)}px`);
+// Collect the Squares: the player dashing along the top row, clear of the logo
+for (let i = 0; i < 4; i++) add('', 250 - i * 40, 90, 24 - i * 5, 24 - i * 5, 0, 'background:#fff');
+sq(325, 90, 88, 'on'); sq(450, 90, 60, 'g'); sq(560, 90, 60); sq(450, 200, 60); sq(560, 200, 60, 'g'); sq(560, 310, 60);
+// Dice Tray, REF, What's the Score, Pitchside
+die(1, 1500, 175, 190, 0);
+add('card y', 1660, 168, 116, 160, -14); add('card rd', 1724, 190, 116, 160, 11);
+add('score', 1868, 175, 140, 140, -5, 'font-size:68px', '5:0');
+add('tile', 2010, 175, 124, 134, 6, '', `<div style="font:900 62px/1 IDB;margin-top:17px">5</div><div style="font:600 21px/1 IDS;color:#9aa0a6;margin-top:7px">CM</div>`);
+</script>
+</body></html>
