@@ -3,6 +3,7 @@ layout: default
 title: Frogito privacy policy
 app_name: Frogito
 icon: /assets/frogito-icon.png
+og_image: /assets/og/frogito.png
 app_home: /frogito/
 permalink: /frogito/privacy/
 ---
