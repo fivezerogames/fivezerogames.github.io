@@ -4,10 +4,12 @@ title: Frogito
 description: "Frogito: From Tadpole to Hero. A pixel-art adventure about a very small frog with a very big job. Coming soon."
 app_name: Frogito
 icon: /assets/frogito-icon.png
+og_image: /assets/og/frogito.png
 app_home: /frogito/
 permalink: /frogito/
 ---
 
+<img class="hero" src="{{ '/assets/og/frogito.png' | relative_url }}" srcset="{{ '/assets/og/frogito.png' | relative_url }} 1x, {{ '/assets/og/frogito-2x.png' | relative_url }} 2x" width="1200" height="630" alt="A koi follows a small tadpole across a pixel-art pond ringed with trees and cattails">
 
 # Frogito: From Tadpole to Hero
 
