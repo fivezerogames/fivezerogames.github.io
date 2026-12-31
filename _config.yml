@@ -9,7 +9,7 @@ lang: en
 social:
   instagram: https://www.instagram.com/fivezero_games/
   youtube: https://www.youtube.com/@FiveZeroGames
-  linkedin:
+  linkedin: https://www.linkedin.com/company/fivezero-games
 markdown: kramdown
 exclude: [README.md, brand/headers, brand/make_brand.py, brand/make_headers.sh, brand/render.js, brand/youtube, brand/linkedin]
 plugins: [jekyll-sitemap]
