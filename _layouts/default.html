@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: 'FiveZero Games makes small, friendly games and apps. Free, with no ads and no tracking.' }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" type="image/png" href="{{ page.icon | default: '/assets/brand/fivezero-mark-64.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/brand/apple-touch-icon.png' | relative_url }}">
   {% assign og_title = page.title | default: site.title %}

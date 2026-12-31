@@ -7,3 +7,7 @@ contact_email: hello@fivezerogames.com
 lang: en
 markdown: kramdown
 exclude: [README.md, brand/headers, brand/make_brand.py, brand/make_headers.sh, brand/render.js, brand/youtube, brand/linkedin]
+plugins: [jekyll-sitemap]
+defaults:
+  - scope: { path: brand }
+    values: { sitemap: false }
