@@ -48,6 +48,8 @@
     .card span { color: var(--muted); font-size: 15px; }
     .app-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
     .app-head img { width: 56px; height: 56px; border-radius: 13px; }
+    .app-head nav { color: var(--muted); font-size: 15px; }
+    .app-head nav a { color: var(--muted); }
     .hero { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); margin: 0 0 28px; }
     .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0 8px; }
     .gallery img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
@@ -88,14 +90,15 @@
     {% if page.app_name %}
     <div class="app-head">
       <img src="{{ page.icon | relative_url }}" alt="">
-      <strong>{{ page.app_name }}</strong>
+      <div>
+        <strong>{{ page.app_name }}</strong>
+        {% if page.app_home %}<nav aria-label="{{ page.app_name | escape }}"><a href="{{ page.app_home | relative_url }}">Support</a> · <a href="{{ page.app_home | append: 'privacy/' | relative_url }}">Privacy policy</a></nav>{% endif %}
+      </div>
     </div>
     {% endif %}
     {{ content }}
     <footer>
-      © {{ site.time | date: '%Y' }} {{ site.company }} ·
-      {% if page.app_home %}<a href="{{ page.app_home | relative_url }}">Support</a> ·
-      <a href="{{ page.app_home | append: 'privacy/' | relative_url }}">Privacy policy</a> · {% endif %}
+      © {{ site.time | date: '%Y' }} {{ site.legal_name }} ·
       <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
       {% include social-links.html %}
     </footer>
