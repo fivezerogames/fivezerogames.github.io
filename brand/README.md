@@ -23,6 +23,7 @@ The SVGs are outlined (no font needed). The type is Inter Display (SIL Open Font
 
 Remake everything with `python3 brand/make_brand.py` (needs `pip install fonttools`, plus Node with Playwright for the PNGs).
 `brand/make_headers.sh` renders the website's share images in `assets/og/` from `brand/headers/*.html`.
+Gohan's (`assets/og/gohan.png`) comes from its own repo: `node design/store/make_store_art.js art`.
 
 Where the splash is used:
 - Dice Tray: `assets/branding/fivezero-splash.png` (Godot boot splash, also the iOS launch screen)

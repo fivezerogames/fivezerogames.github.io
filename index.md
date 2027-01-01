@@ -29,6 +29,10 @@ layout: default
     <img src="{{ '/assets/do-this-next-icon.png' | relative_url }}" alt="">
     <div><strong>Do This Next</strong><span>A simple task list with one thing at the top, and friendly reminders until it's done. For iPhone and Apple Watch.</span><em>Free on the App Store</em></div>
   </a>
+  <a class="card" href="{{ '/gohan/' | relative_url }}">
+    <img src="{{ '/assets/gohan-icon.png' | relative_url }}" alt="">
+    <div><strong>Gohan</strong><span>Your meals on one sticky note, your store list on another. Write down what sounds good and get one list for the store.</span><em>Coming soon</em></div>
+  </a>
   <a class="card" href="{{ '/collect-the-squares/' | relative_url }}">
     <img src="{{ '/assets/collect-the-squares-icon.png' | relative_url }}" alt="">
     <div><strong>Collect The Squares</strong><span>A fast grid speedrun. Collect every square, beat the clock, and top the leaderboard. Coming soon to the Mac App Store, Google Play and Steam.</span><em>Free on the App Store and itch.io</em></div>
