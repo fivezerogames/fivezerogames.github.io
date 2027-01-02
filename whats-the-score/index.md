@@ -22,16 +22,16 @@ Questions, problems or ideas? Email **[{{ site.contact_email }}](mailto:{{ site.
 ## How to use it
 
 - **Change a score by 1:** tap **-** or **+** under the score.
-- **Add or subtract any number:** tap the score, type the number, then tap **+** or **-**. Tap anywhere else to cancel.
-- **Rename a player:** tap their name.
-- **New game, reset players and settings:** tap the **0:0** button at the bottom of the screen.
-- **Settings:** choose 1 to 4 players, the scoring style, whether the highest or lowest score wins, or a preset (Baseball, Basketball, Football, Golf, Hockey, Soccer, Volleyball or Board Game).
+- **Add or subtract any number:** tap the score, type the number, then tap **+** or **-** above the keyboard.
+- **Rename a player:** tap their name. Hold it to remove them.
+- **New game, settings, reset players and help:** tap the **0:0** button at the bottom of the screen.
+- **Settings:** pick what you're playing (Baseball, Basketball, Football, Soccer, Hockey, Volleyball, Golf or Board game) to set everything up at once. Or choose 1 to 4 players, the scoring style, and whether the highest or lowest score wins.
 
 ### Scoring styles
 
 - **Simple:** - and + change the score by 1.
-- **1 2 3:** add 1, 2 or 3 points at a time, with a switch to subtract instead. Handy for basketball.
-- **Turn-based:** enter each player's points for every turn. Swipe right to look back at earlier turns, tap one to edit it, or swipe up on it to delete it. Hold any score to jump back to the current turn.
+- **1 2 3:** add 1, 2 or 3 points at a time. Tap the score to fix a mistake. Handy for basketball.
+- **Turn-based:** choose who goes first, then tap the score to enter each player's points for every turn. Swipe right to look back at earlier turns, tap one to edit it, or swipe up on it to delete it. Hold any score to jump back to the current turn.
 
 ## Common questions
 
