@@ -79,6 +79,11 @@ No. I never see your list. See the [privacy policy]({{ '/do-this-next/privacy/' 
 
 ## What's new
 
+### Version 1.1.1 · January 2027
+
+- **Snooze first:** **In an hour** is now the first button on reminders, on your iPhone and Apple Watch. **Done** is right after it.
+- **Double tap:** if your Apple Watch has the double tap gesture, using it on a reminder now snoozes it for an hour.
+
 ### Version 1.1 · December 2026
 
 Do This Next is now all about today.
